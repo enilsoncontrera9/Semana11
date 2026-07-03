@@ -1,0 +1,25 @@
+Entidad: Reporte
+
+Campos principales:
+
+-id
+-asunto
+-descripcion
+-fecha
+
+Propósito:
+Guardar los reportes realizados por la comunidad para llevar un seguimiento de cada caso.
+
+Entidad: Comentario
+
+Campos principales:
+
+-id
+-reporte_id
+-autor
+-mensaje
+-fecha
+
+Propósito:
+Registrar los comentarios o actualizaciones de cada reporte para mantener informada a la comunidad 
+sobre su avance.

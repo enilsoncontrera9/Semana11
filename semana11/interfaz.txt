@@ -1,0 +1,10 @@
+Formulario para crear una causa.
+Botón para apoyar una causa.
+Contador de apoyos.
+Vista de causas disponibles.
+
+Respuesta : 
+La plataforma tendría un formulario para crear una nueva causa con un título, una descripción y la fecha. 
+También mostraría una lista con todas las causas disponibles para que los usuarios puedan consultarlas. 
+Cada causa tendría un botón para brindar apoyo y un contador que muestre cuántos apoyos ha recibido. 
+La interfaz sería sencilla, fácil de usar y no mostraría información privada de los usuarios.
